@@ -148,4 +148,8 @@ a:focus-visible {
     margin-bottom: 72px;
   }
 
+  .wordart {
+    letter-spacing: -0.035em;
+  }
+
 }
