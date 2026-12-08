@@ -1,11 +1,12 @@
 :root {
-  --bg: #faf7f0;
-  --fg: #161514;
-  --muted: #4f4b44;
-  --subtle: #726c62;
-  --rule: #e3ddd0;
-  --accent: #0737d6;
-  --accent-deep: #0628b8;
+  color-scheme: dark;
+  --bg: #231c0c;
+  --fg: #dbd8d3;
+  --muted: #c2bcb0;
+  --subtle: #a59d92;
+  --rule: #473d28;
+  --accent: #45c8ff;
+  --accent-deep: #72d6ff;
   --accent-bright: #45c8ff;
   --reading-size: 1.125rem;
   --reading-lh: 1.78;
@@ -74,9 +75,9 @@ body {
   width: 0%;
   background: linear-gradient(
     90deg,
-    var(--accent-deep) 0%,
-    var(--accent) 65%,
-    var(--accent-bright) 100%
+    #0737d6 0%,
+    #2294ff 55%,
+    #45c8ff 100%
   );
   transition: width 0.08s linear;
 }
@@ -340,8 +341,9 @@ h2 {
 }
 
 .chapter-heading-first {
-  margin-top: 30px;
-  padding-top: 26px;
+  margin-top: 12px;
+  padding-top: 8px;
+  border-top: none;
 }
 
 p {
@@ -487,6 +489,12 @@ a:focus-visible {
 
   .mobile-toc {
     display: none;
+  }
+
+  .chapter-heading-first {
+    margin-top: 28px;
+    padding-top: 26px;
+    border-top: 1px solid var(--rule);
   }
 }
 
